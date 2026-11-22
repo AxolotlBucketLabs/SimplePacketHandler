@@ -4,12 +4,12 @@ A PocketMine-MP library/virion that provides a simple API to handle data packets
 
 [![CI](https://github.com/AxolotlBucketLabs/SimplePacketHandler/actions/workflows/test.yml/badge.svg)](https://github.com/AxolotlBucketLabs/SimplePacketHandler/actions/workflows/test.yml)
 [![Latest release](https://img.shields.io/github/v/release/AxolotlBucketLabs/SimplePacketHandler)](https://github.com/AxolotlBucketLabs/SimplePacketHandler/releases/latest)
-[![License](https://img.shields.io/github/license/AxolotlBucketLabs/SimplePacketHandler)](https://github.com/AxolotlBucketLabs/SimplePacketHandler/blob/pm5/LICENSE)
+[![License](https://img.shields.io/github/license/AxolotlBucketLabs/SimplePacketHandler)](LICENSE)
 [![Discord](https://img.shields.io/discord/1568295845374206052?label=Discord&logo=discord&logoColor=white&color=5865F2)](https://discord.gg/Pk4FrNvHnM)
 
 ## Compatibility
 
-The virion manifest requires Axolotl-PM API `5.36.0` or newer. The Composer test environment pins Axolotl-PM `5.49.1`. See the [test workflow](https://github.com/AxolotlBucketLabs/SimplePacketHandler/actions/workflows/test.yml) for the exact checks.
+The virion manifest requires Axolotl-PM API `5.36.0` or newer. The Composer test environment pins Axolotl-PM `5.51.1`. See the [test workflow](https://github.com/AxolotlBucketLabs/SimplePacketHandler/actions/workflows/test.yml) for the exact checks.
 
 ## Installation
 
