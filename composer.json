@@ -8,7 +8,7 @@
         "pocketmine/pocketmine-mp": "^5.0.0"
     },
     "require-dev": {
-        "axolotl-pm/pocketmine-mp": "5.51.1",
+        "axolotl-pm/pocketmine-mp": "5.53.0",
         "phpstan/phpstan": "2.3.1",
         "phpstan/phpstan-phpunit": "^2.0",
         "phpunit/phpunit": "^10.5"
@@ -23,13 +23,6 @@
         {
             "name": "Muqsit",
             "email": "hackhack05@gmail.com"
-        }
-    ],
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/axolotl-pm/PocketMine-MP",
-            "no-api": true
         }
     ],
     "scripts": {
