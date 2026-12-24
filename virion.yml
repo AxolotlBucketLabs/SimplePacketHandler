@@ -1,6 +1,6 @@
 name: PacketHandler
 antigen: muqsit\simplepackethandler
 api: 5.36.0
-version: 0.1.10
+version: 0.1.11
 author: Muqsit
 authors: [AxolotlBucketLabs]
